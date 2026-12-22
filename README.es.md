@@ -2,15 +2,22 @@
 
 [English](./README.md) · [Português](./README.pt-BR.md)
 
-Soy **desarrollador full stack especializado en backend**. Trabajo en Brasil y Argentina y fundé [Pineapple Lab](https://pineapplelab.net/), donde desarrollo software a medida y automatizo procesos empresariales.
+Soy **desarrollador full stack especializado en backend** y fundador de [Pineapple Lab](https://pineapplelab.net/). Trabajo en Brasil y Argentina y hablo portugués, español e inglés.
 
-Trabajo principalmente con Python, FastAPI y PostgreSQL en el backend y con TypeScript y React en el frontend.
+Empecé a desarrollar proyectos personales en **2018**. Entre 2023 y 2024 empecé a trabajar también con sistemas empresariales. Ahí aprendí a modificar software que otros equipos ya usan a diario. Un desafío que disfruto es encontrar la manera de cambiar una regla de negocio sin interrumpir las integraciones que dependen de ella.
 
-## Proyectos destacados
+## Mi experiencia en software
 
-- **[PinePet](https://pinepet.com.br)** — Desarrollo herramientas para que las tiendas de mascotas y los equipos veterinarios gestionen turnos, fichas de mascotas, inventario y ventas.
-- **Sistemas empresariales** — Modernizo aplicaciones heredadas, desarrollo APIs REST y diseño circuitos de aprobación que registran quién aprobó cada solicitud y cuándo.
+- **Sistemas empresariales** — Modernizo aplicaciones internas, desarrollo APIs REST y hago migraciones de bases de datos relacionales. En los circuitos de aprobación, implemento controles que definen quién puede intervenir en una solicitud y registran cada decisión.
+- **Pineapple Lab** — Desarrollo software a medida e integro las herramientas que usan mis clientes. También creo las herramientas que uso en mi empresa para organizar proyectos, contratos y mensajes.
+- **PetFlow.PRO y [PinePet](https://pinepet.com.br)** — En PetFlow trabajé en el registro de usuarios, la autenticación y la mensajería entre aplicaciones. En PinePet conecto los turnos recurrentes con las fichas de las mascotas, el inventario y las ventas de tiendas y equipos veterinarios.
 
-Mi experiencia en salud e [investigación científica](./RESEARCH.md) influye en cómo trabajo con datos. Para mí es importante poder rastrear el origen de un resultado y reproducirlo.
+Uso principalmente **Python, FastAPI y PostgreSQL** en el backend y **TypeScript y React** en el frontend. También trabajo con PHP, Node.js, MySQL y Docker.
 
-[Portafolio completo](./PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/) · [victor@petflow.pro](mailto:victor@petflow.pro)
+## Enfermería e investigación
+
+Estudié Enfermería en la Faculdade Moinhos de Vento. Como parte de un proyecto de intervención de la carrera vinculado al Hospital Moinhos de Vento, trabajé en un sistema para organizar los horarios del personal de salud y traducir las restricciones de los turnos en reglas del sistema.
+
+En **2024** fui el primer autor de un [estudio publicado en el International Journal of Nursing Practice](https://pubmed.ncbi.nlm.nih.gov/39431424/). Comparamos los costos de internación de pacientes que sufrieron caídas en el hospital con los de pacientes de perfil similar que no sufrieron caídas. Esa experiencia sigue influyendo en cómo documento los supuestos de un análisis y verifico el origen de cada resultado.
+
+[Portafolio técnico](./PROJECTS.md) · [Investigación](./RESEARCH.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/) · [victor@petflow.pro](mailto:victor@petflow.pro)
