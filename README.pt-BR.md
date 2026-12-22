@@ -18,6 +18,6 @@ Durante meus estudos em Enfermagem na Faculdade Moinhos de Vento, trabalhei em u
 
 ---
 
-[Portfólio técnico](./PROJECTS.md) · [Pesquisa](./RESEARCH.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/) · [victor@petflow.pro](mailto:victor@petflow.pro)
+[Portfólio técnico](./PROJECTS.md) · [Pesquisa](./RESEARCH.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/)
 
 [English](./README.md) · [Español](./README.es.md)
