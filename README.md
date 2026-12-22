@@ -18,6 +18,6 @@ My nursing studies at Faculdade Moinhos de Vento led me to work on staff schedul
 
 ---
 
-[Engineering portfolio](./PROJECTS.md) · [Research](./RESEARCH.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/) · [victor@petflow.pro](mailto:victor@petflow.pro)
+[Engineering portfolio](./PROJECTS.md) · [Research](./RESEARCH.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/)
 
 [Português](./README.pt-BR.md) · [Español](./README.es.md)
