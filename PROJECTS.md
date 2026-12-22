@@ -215,4 +215,4 @@ It demonstrates focused frontend fundamentals but is **not** representative of t
 
 **No fabricated numbers:** this portfolio intentionally avoids invented customer counts, revenue, system throughput, repository activity or production-readiness claims.
 
-[← Back to my GitHub profile](README.md) · [Research](RESEARCH.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/) · [Contact](mailto:victor@petflow.pro)
+[← Back to my GitHub profile](README.md) · [Research](RESEARCH.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/)
