@@ -1,23 +1,34 @@
 # Victor Antoniazi Gonzalez
 
-Sou **desenvolvedor full stack com foco em backend** e fundador da [Pineapple Lab](https://pineapplelab.net/). Trabalho no Brasil e na Argentina, criando software para empresas e modernizando os sistemas que elas já usam.
+**Desenvolvedor full stack com foco em backend** · Brasil e Argentina
 
-Comecei a desenvolver projetos pessoais em 2018. Entre 2023 e 2024, passei a trabalhar também com sistemas empresariais, com foco em APIs, integrações e controle de acesso.
+Comecei a desenvolver software em 2018, com projetos pessoais. Hoje modernizo sistemas empresariais e conduzo a [Pineapple Lab](https://pineapplelab.net/), onde crio soluções para pequenas empresas.
 
-### O que desenvolvo
+[Portfólio técnico](./PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/) · [English](./README.md) · [Español](./README.es.md)
 
-- **Sistemas empresariais** — Modernizo aplicações legadas por etapas, preservando os contratos das APIs e implementando controle de acesso por função e trilhas de auditoria.
-- **[PinePet](https://pinepet.com.br)** — Desenvolvo recursos de agendamento, estoque e vendas para o setor pet. As empresas compartilham a plataforma SaaS, mas cada uma só tem acesso aos próprios dados.
-- **Pineapple Lab** — Crio aplicações sob medida para clientes e automatizo tarefas de gestão de contratos, acompanhamento de projetos e envio de mensagens.
+## Projetos em destaque
 
-Uso **Python, FastAPI e PostgreSQL** nos serviços de backend, **React e TypeScript** nas interfaces e Docker e pipelines de CI/CD nas implantações.
+<a href="./assets/pinepet.webp"><img src="./assets/pinepet.webp" width="49%" alt="Demonstração do estoque do PinePet"></a> <a href="./assets/pineapple-lab.png"><img src="./assets/pineapple-lab.png" width="49%" alt="Site da Pineapple Lab"></a>
+
+**[PinePet](https://pinepet.com.br/) · SaaS para o setor pet**  
+Desenvolvo ferramentas de agendamento, estoque e vendas para pet shops. O painel de estoque sinaliza produtos em falta e lotes próximos do vencimento. No backend, mantenho os dados de cada empresa separados.
+
+**Sistemas empresariais · Aprovações e controle de acesso**  
+Modernizo sistemas legados preservando as integrações existentes. Em fluxos de aprovação com várias etapas, uso APIs REST para verificar permissões a cada etapa e registrar quem tomou cada decisão.
+
+**[Pineapple Lab](https://pineapplelab.net/) · Sites e automação**  
+Fundei a Pineapple Lab para criar sites e integrar ferramentas de gestão. Também uso tarefas agendadas e integrações com serviços de mensagens para automatizar rotinas de projetos e contratos.
+
+### Ferramentas que uso
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,react,ts,docker&theme=dark" height="34" alt="Python, FastAPI, PostgreSQL, React, TypeScript, Docker">
+
+**Backend e dados** · Python, FastAPI, PostgreSQL, MySQL  
+**Frontend** · React, TypeScript  
+**Entrega** · Docker, Linux, Azure DevOps, CI/CD
 
 ### Saúde e pesquisa
 
-Durante meus estudos em Enfermagem na Faculdade Moinhos de Vento, trabalhei em um projeto acadêmico de software para organizar escalas de profissionais de saúde. Também sou o primeiro autor de um [estudo de 2024 sobre os custos hospitalares associados a quedas de pacientes](https://pubmed.ncbi.nlm.nih.gov/39431424/), publicado no *International Journal of Nursing Practice*.
+Durante meus estudos em Enfermagem na Faculdade Moinhos de Vento, trabalhei em um projeto de software para organizar escalas de profissionais de saúde. Sou o primeiro autor de um [estudo de 2024 sobre os custos hospitalares associados a quedas de pacientes](https://pubmed.ncbi.nlm.nih.gov/39431424/), publicado no *International Journal of Nursing Practice*.
 
----
-
-[Portfólio técnico](./PROJECTS.md) · [Pesquisa](./RESEARCH.md) · [LinkedIn](https://www.linkedin.com/in/victor-antoniazi/)
-
-[English](./README.md) · [Español](./README.es.md)
+[Pesquisa](./RESEARCH.md) · [ORCID](https://orcid.org/0000-0001-7577-464X)
